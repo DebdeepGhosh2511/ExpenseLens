@@ -1,0 +1,6 @@
+
+pandas
+numpy
+Faker
+mysql-connector-python
+python-dotenv
